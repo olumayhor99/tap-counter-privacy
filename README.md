@@ -1,15 +1,15 @@
-# Privacy Policy for Tap Counter
+# Privacy Policy for Countly
 
 **Last updated:** February 2026  
 
-Tap Counter respects your privacy.  
+Countly respects your privacy.  
 This Privacy Policy explains how information is handled when you use the Tap Counter iOS application.
 
 ---
 
 ## 1. Information We Do Not Collect
 
-Tap Counter is designed to work **without collecting personal data**.
+Countly is designed to work **without collecting personal data**.
 
 We do **not**:
 
@@ -25,7 +25,7 @@ All counting data and history are stored **locally on your device only** using A
 
 ## 2. Advertising
 
-The free version of Tap Counter may display **banner advertisements** provided by third-party ad networks.
+The free version of Countly may display **banner advertisements** provided by third-party ad networks.
 
 These ad providers may:
 
@@ -39,7 +39,7 @@ This information is handled **directly by the ad provider**, not by Tap Counter.
 
 ## 3. App Tracking Transparency (ATT)
 
-If required by Apple, Tap Counter will request permission to **track activity across apps and websites** for advertising purposes using Apple’s App Tracking Transparency framework.
+If required by Apple, Countly will request permission to **track activity across apps and websites** for advertising purposes using Apple’s App Tracking Transparency framework.
 
 You can:
 
@@ -54,7 +54,7 @@ If you deny tracking:
 
 ## 4. In-App Purchases
 
-Tap Counter may offer a **one-time purchase** to:
+Countly may offer a **one-time purchase** to:
 
 - Remove ads  
 - Unlock premium features such as widgets or multiple counters  
@@ -67,21 +67,21 @@ We do **not** receive or store your payment information.
 ## 5. Data Storage & Security
 
 - All user data (counts, history, settings) stays **on your device**.  
-- We do **not operate external servers** for Tap Counter.  
+- We do **not operate external servers** for Countly.  
 - Standard **iOS security protections** apply.
 
 ---
 
 ## 6. Children’s Privacy
 
-Tap Counter does **not knowingly collect personal information from children**.  
+Countly does **not knowingly collect personal information from children**.  
 Because no personal data is collected, the app is suitable for **general audiences**.
 
 ---
 
 ## 7. Third-Party Services
 
-Tap Counter may use:
+Countly may use:
 
 - Apple services for **in-app purchases**  
 - **Third-party advertising SDKs**
